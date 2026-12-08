@@ -1,0 +1,6 @@
+{
+  "appId": "com.cineview",
+  "appName": "CineView",
+  "webDir": "dist",
+  "loggingBehavior": "none"
+}
